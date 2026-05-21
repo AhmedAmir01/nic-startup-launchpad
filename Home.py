@@ -42,4 +42,4 @@ st.markdown("---")
 st.info("👈 Click **Startup Idea Generator** in the sidebar to start!")
 
 st.markdown("---")
-st.caption("Built for National Incubation Center · Developed by Your Name")
+st.caption("Built for National Incubation Center · Developed by Muhammad Ahmed")
