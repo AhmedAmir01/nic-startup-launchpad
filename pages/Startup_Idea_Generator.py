@@ -102,4 +102,4 @@ Be specific, practical, and focused on the Pakistani market where relevant.
                 st.error(f"❌ Something went wrong: {e}")
 
 st.markdown("---")
-st.caption("Built for National Incubation Center · Developed by Your Name")
+st.caption("Built for National Incubation Center · Developed by Muhammad Ahmed")
